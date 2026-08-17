@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+background-color: #aac4f8;
+}
+
+header {
+    background: rgb(4, 4, 31);
+    border: 1px solid black;
+    text-align: center;
+    color: wheat;
+    padding: 30px;
+}
+
+header h2 {
+    color: rgb(80, 80, 249);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header p {
+    padding: 20px;
+    color: rgb(157, 157, 158);
+}
+
+header div {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+header div a {
+    color: rgb(215, 212, 212);
+    background: rgb(38, 38, 38);
+    padding: 10px 25px;
+    border-radius: 40px;
+    text-decoration: none;
+
+}
+
+#about_me {
+    margin: 30px;
+    background: rgb(255, 255, 255);
+    box-shadow: 15px 15px 10 black;
+    padding: 20px 30px 30px;
+    border-radius: 20px;
+}
+
+#about_me h2 {
+    color: black;
+    /* font-size: 25px; */
+    border-left: 5px solid blue;
+    padding-left: 4px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#about_me article {
+    padding: 20px;
+    text-align: center;
+}
+
+#about_me article img {
+    border-radius: 100%;
+    border: 5px solid rgb(0, 132, 255);
+}
+
+#about_me article figcaption {
+    padding: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(97, 97, 97);
+
+
+}
+
+#about_me p {
+    text-align: center;
+    color: black;
+    background-color: rgb(226, 226, 226);
+    padding: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+#projects {
+    padding: 30px;
+    background-color: white;
+    margin: 20px 30px 30px;
+    border-radius: 20px;
+
+}
+
+#projects h2 {
+    color: black;
+    /* font-size: 25px; */
+    border-left: 5px solid blue;
+    padding-left: 4px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.myprojects {
+    padding: 40px;
+    display: flex;
+    /* justify-content: start; */
+    /* justify-content: space-around;   */
+    border-radius: 40px;
+    gap: 40px;
+
+}
+
+.myprojects div {
+    background-color: rgb(226, 226, 226);
+    padding: 30px 30px 50px 30px;
+    border-radius: 30px;
+    width: 100%;
+    height: auto;
+    
+
+}
+
+.myprojects div h3 {
+    color: black;
+    padding-left: 4px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.myprojects div p {
+    padding: 30px 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.myprojects div a {
+    text-decoration: none;
+    color: white;
+    background: rgb(0, 82, 111);
+    padding: 12px;
+    margin-top: 0px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 15px;
+}
+
+.Skills {
+    background-color: rgb(226, 226, 226);
+    padding: 40px 30px;
+    margin-left: 40px ;
+    margin-right: 40px ;
+    border-radius: 20px;
+
+}
+.Skills h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-bottom: 30px;
+
+}
+.Skills a{
+    margin: 30px;
+    text-decoration: none;
+    font-weight: 900;
+    color: #00526F;
+    background-color: #a0d1e3;
+    padding: 12px;
+    box-shadow:1px 1px 20px #00526F;
+    border-radius: 20px;
+}
+#intro {
+    margin: 30px;
+    background: rgb(255, 255, 255);
+    padding: 20px 30px 30px;
+    border-radius: 20px;
+    overflow: none;
+}
+#intro h3 {
+    color: black;
+    border-left: 5px solid blue;
+    padding-left: 4px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#intro img {
+    /* padding-top: 30px; */
+    border-radius: 20px;
+    overflow: none;
+    border: 1px solid black;
+    margin-top: 30px;
+    align-items: center;
+    position: relative;
+    left: 40%;
+}
+footer {
+    background: rgb(4, 4, 31);
+    margin: 30px;
+    padding: 20px 30px 30px;
+    border-radius: 20px;
+    overflow: none;
+}
+
+footer h2 {
+     color: rgb(255, 255, 255);
+    border-left: 5px solid blue;
+    padding-left: 4px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+footer p:nth-of-type(1) {
+    color: white;
+    padding:15px 0 5px 0;
+}
+footer p:nth-of-type(2){
+     color: white;
+     padding-bottom: 30px;
+} 
+footer span {
+    color: rgb(0, 191, 255);
+}
+footer label {
+    color: white;
+    margin-top: 45px;
+}
+footer label {
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+margin-top: 40px;
+}
+footer input {
+    background: transparent;
+    border: none;
+    padding: ;
+    background-color: #0d1214;
+    padding: 8px;
+    margin: 4px 0;
+    width: 50%;
+    border:1px solid #5d5d5d;
+    border-radius: 5px;
+}
+footer button {
+    margin-top: 15px;
+    font-size: 12px;
+    padding: 5px ;
+    color: white;
+    background-color: rgb(0, 110, 255);
+    font-weight: 600;
+    border-radius: 6px;
+    border: none;
+
+}
+#link {
+    display: flex;
+    padding: 10px 0;
+    padding-top: 10px;
+    justify-content: space-between;
+    border-top:1px solid #333333;
+    margin-top: 15px;
+
+}
+#link h6{
+    color: #696969;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#link div a {
+    color: blue;
+}
+footer input:nth-of-type(3) {
+    height: 150px;
+}
